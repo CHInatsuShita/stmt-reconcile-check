@@ -1,0 +1,37 @@
+{
+  "name": "stmt-reconcile-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit bank and credit card statement CSVs with integer-cent dual-anchor running-balance math before importing into QuickBooks, Xero, or Excel.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "bank-statement",
+    "reconciliation",
+    "accounting",
+    "bookkeeping",
+    "quickbooks",
+    "xero",
+    "csv",
+    "finance",
+    "audit",
+    "cli"
+  ],
+  "bin": {
+    "stmt-reconcile-check": "./bin/stmt-reconcile-check.mjs"
+  },
+  "exports": {
+    ".": "./src/reconcile.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node bin/stmt-reconcile-check.mjs --demo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CHInatsuShita/stmt-reconcile-check.git"
+  },
+  "homepage": "https://ledgerdrop-1y5.pages.dev"
+}
